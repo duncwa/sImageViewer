@@ -17,8 +17,8 @@ GEM
       minitest (>= 5.1)
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
-    addressable (2.8.7)
-      public_suffix (>= 2.0.2, < 7.0)x
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
     algoliasearch (1.27.5)
       httpclient (~> 2.8, >= 2.8.3)
       json (>= 1.5.1)
@@ -486,4 +486,4 @@ DEPENDENCIES
   xcpretty-json-formatter
 
 BUNDLED WITH
-   2.6.9
+   2.7.2
